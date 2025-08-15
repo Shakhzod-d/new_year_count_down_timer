@@ -3,7 +3,9 @@ const hoursEl = document.getElementById("hours");
 const minsEl = document.getElementById("mins");
 const secondsEl = document.getElementById("seconds");
 
-const newYears = "1 Jan 2023";
+// const newYears = "1 Jan 2023";
+const currentYear = new Date().getFullYear();
+const newYears = `1 Jan ${currentYear + 1}`;
 
 function countdown() {
   const newYearDate = new Date(newYears);
@@ -20,7 +22,7 @@ function countdown() {
   hoursEl.innerHTML = formatTime(hours);
   minsEl.innerHTML = formatTime(mins);
   secondsEl.innerHTML = formatTime(seconds);
-  console.log(days, hours, mins, seconds);
+  // console.log(days, hours, mins, seconds);
 }
 
 function formatTime(time) {
